@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 -->
+    <color name="primary">#90CAF9</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="on_primary">#121212</color>
+
+    <!-- 次要色 -->
+    <color name="secondary">#FFB74D</color>
+    <color name="secondary_light">#E65100</color>
+
+    <!-- 功能色 -->
+    <color name="success">#81C784</color>
+    <color name="success_light">#1B5E20</color>
+    <color name="warning">#FFD54F</color>
+    <color name="warning_light">#F57F17</color>
+    <color name="error">#EF9A9A</color>
+    <color name="error_light">#C62828</color>
+    <color name="info">#4FC3F7</color>
+    <color name="info_light">#01579B</color>
+
+    <!-- 背景色 -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="card_background">#2C2C2C</color>
+    <color name="wifi_blue">#64B5F6</color>
+    <color name="wifi_green">#81C784</color>
+
+    <!-- 文字色 -->
+    <color name="text_primary">#E1E1E1</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="text_hint">#707070</color>
+
+    <!-- 分割线 -->
+    <color name="divider">#333333</color>
+
+    <!-- 卡片阴影 -->
+    <color name="card_shadow">#00000000</color>
+
+    <!-- 半透明遮罩 -->
+    <color name="scrim">#CC000000</color>
+    <color name="scrim_light">#44000000</color>
+
+    <!-- 渐变开始色 -->
+    <color name="gradient_start">#0D47A1</color>
+    <color name="gradient_end">#1565C0</color>
+</resources>

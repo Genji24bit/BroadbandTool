@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 允许所有明文流量（用于访问光猫和路由器内网地址） -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <!-- 明确允许特定域名和IP -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">10086.gs.cn</domain>
+        <domain includeSubdomains="true">192.168.1.1</domain>
+        <domain includeSubdomains="true">192.168.10.1</domain>
+    </domain-config>
+</network-security-config>

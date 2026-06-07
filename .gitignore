@@ -1,0 +1,22 @@
+# Android Build
+build_out/
+app/build/
+.gradle/
+local.properties
+*.apk
+*.zip
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Others
+*.log
+.cxx/
+
+# Gradle Distribution
+gradle-*.zip

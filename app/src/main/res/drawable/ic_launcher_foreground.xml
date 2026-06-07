@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- WiFi 信号弧 - 最外层 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M34,44m-1,1a20,20 0,0 1,40 0l-4,4a16,16 0,0 0,-32 0l-4,-4Z" />
+    <!-- WiFi 信号弧 - 中间层 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M40,50m-1,1a13,13 0,0 1,28 0l-4,4a9,9 0,0 0,-20 0l-4,-4Z" />
+    <!-- WiFi 信号弧 - 最内层 -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M46,56m-1,1a7,7 0,0 1,16 0l-4,4a3,3 0,0 0,-8 0l-4,-4Z" />
+    <!-- WiFi 圆点（中心） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,66m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+</vector>
